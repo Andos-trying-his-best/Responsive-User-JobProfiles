@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans';
+}
+
+body {
+    background-color: #f9f9fb;
+}
+
+/* Typography */
+h1 {
+    color: #121926;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+h2 {
+    color: #364152;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+p {
+    color: #565f6e;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-justify: inter-word;
+}
+
+i {
+    color: #9f7aea;
+    font-size: 0.35rem;
+}
+
+/* Buttons */
+btn {
+    background-color: white;
+    border: 1.75px solid #b4b5b8;
+    font-size: 0.6em;
+    font-weight: 600;
+    color: #364152;
+    padding-inline: 0.8rem;
+    padding-block: 0.1rem;
+    border-radius: 0.25rem;
+}
+
+/* Images */
+img {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+}
+
+.UserPricers img {
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 50%;
+}
+
+/* Layout */
+.container {
+    padding: 2rem;
+}
+
+.container .box {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin: auto;
+    justify-content: center;
+}
+
+.container .box .Users {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 26rem;
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    padding: 2rem;
+    border-radius: 0.55rem;
+    box-shadow: 0 0.75px 0px rgba(0, 0, 0, 0.1);
+    transition: 0.7s ease, 0.7s ease;
+    flex-shrink: 1;
+    flex-grow: 0;
+    flex-basis: 24rem;
+}
+
+.container .box .Users:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.container .box .Users .UserDetails {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.container .box .Users .UserPricers {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.btn {
+    justify-content: center;
+    align-items: center;
+}
+
+/* Footer */
+.Credit {
+    text-align: center;
+    color: #64748b;
+    text-decoration: underline;
+    text-decoration-thickness: 0.005rem;
+}
